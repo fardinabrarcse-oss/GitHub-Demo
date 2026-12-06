@@ -1,2 +1,2 @@
 # GitHub-Demo
-This is my first repository.<br>Aythor-FArdin Abrar
+This is my first repository.<br>Author-Fardin Abrar
